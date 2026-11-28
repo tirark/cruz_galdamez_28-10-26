@@ -183,3 +183,6 @@ php artisan test
 ## Licencias y atribución
 
 Laravel y los paquetes utilizados mantienen sus propias licencias. Antes de publicar o redistribuir este proyecto, revisa los avisos de licencia y autoría presentes en el repositorio de origen y conserva los que sean aplicables. La documentación de este README no cambia la autoría del código fuente.
+=======
+# cruz_galdamez_28-10-26
+>>>>>>> 3389d2a970c619131873f33152ed3854f54e0426
